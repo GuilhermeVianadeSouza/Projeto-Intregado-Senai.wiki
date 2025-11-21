@@ -6,14 +6,14 @@
 Versão | Data | Autor | Descrição
 -- | -- | -- | --
 1.0 | 20/11/2025 | Guilherme Viana de Souza, Nathan da Silva Costa | Criação da documentação TAP para o projeto. Integração do levantamento de requisitos
-1.1 | 23/10/2025 | Guilherme Viana de Souza | Finalização da documentação TAP para o projeto
+1.1 | 21/11/2025 | Guilherme Viana de Souza, Nathan da Silva Costa | Correção de erros/simplificações da documentação TAP. Correção do levantamento de requisitos
 
 
 <p><strong>Objetivo do Projeto</strong></p>
 <p>Projetar e desenvolver um sistema que permita aos cidadãos registrar e
 reportar problemas urbanos encontrados em sua cidade ou bairro.</p>
 <p><strong>Justificativa do Projeto</strong></p>
-<p>Este projeto está sendo desenvolvido com a finalidade de demonstrar as habilidades desenvolvidas em cada matéria de cada membro, realizando um projeto completo com levantamento dos requisitos, backend, frontend, banco de dados, e documentação e organização completa do software.</p>
+<p>Este projeto está sendo desenvolvido com a finalidade de demonstrar as habilidades desenvolvidas em cada matéria de cada membro, realizando um projeto completo com levantamento dos requisitos, backend, frontend, banco de dados, e documentação e organização completa do software. Este projeto deve facilitar a comunicação entre prefeitura e cidadãos em denunciar ocorrências.</p>
 <p><strong>Critério de Sucesso</strong></p>
 <ul>
 <li>Desenvolvimento da capacidade de trabalhar e organizar o desenvolvimento de um software em conjunto (80%)</li>
