@@ -1,128 +1,119 @@
-<html>
-<body>
-<!--StartFragment--><p><strong>Termo de Abertura de Projeto</strong></p>
-<p><strong>Controle de versão</strong></p>
+# **Termo de Abertura de Projeto**
 
-Versão | Data | Autor | Descrição
--- | -- | -- | --
-1.0 | 20/11/2025 | Guilherme Viana de Souza, Nathan da Silva Costa | Criação da documentação TAP para o projeto. Integração do levantamento de requisitos
-1.1 | 21/11/2025 | Guilherme Viana de Souza, Nathan da Silva Costa | Correção de erros/simplificações da documentação TAP. Correção do levantamento de requisitos
+## **Controle de versão**
 
+| Versão | Data | Autor | Descrição |
+| --- | --- | --- | --- |
+| 1.0 | 20/11/2025 | Guilherme Viana de Souza, Nathan da Silva Costa | Criação da documentação TAP para o projeto. Integração do levantamento de requisitos |
+| 1.1 | 21/11/2025 | Guilherme Viana de Souza, Nathan da Silva Costa | Correção de erros/simplificações da documentação TAP. Revisão e correção do levantamento de requisitos |
 
-<p><strong>Objetivo do Projeto</strong></p>
-<p>Projetar e desenvolver um sistema que permita aos cidadãos registrar e
-reportar problemas urbanos encontrados em sua cidade ou bairro.</p>
-<p><strong>Justificativa do Projeto</strong></p>
-<p>Este projeto está sendo desenvolvido com a finalidade de demonstrar as habilidades desenvolvidas em cada matéria de cada membro, realizando um projeto completo com levantamento dos requisitos, backend, frontend, banco de dados, e documentação e organização completa do software. Este projeto deve facilitar a comunicação entre prefeitura e cidadãos em denunciar ocorrências.</p>
-<p><strong>Critério de Sucesso</strong></p>
-<ul>
-<li>Desenvolvimento da capacidade de trabalhar e organizar o desenvolvimento de um software em conjunto (80%)</li>
-<li>Aprovação dos professores (100%)</li>
-</ul>
-<p><strong>Descrição de Projeto e necessidades</strong></p>
-<!-- notionvc: 63f3eae6-9fb2-4ec8-97ac-5d3018c5a156 --><!--EndFragment-->
+## **Objetivo do Projeto**
 
-**Necessidades**
+Projetar e desenvolver um sistema que permita aos cidadãos registrar e reportar problemas urbanos encontrados em sua cidade ou bairro.
 
-- *O Projeto deve ser Aprovado de forma técnica sobre supervisão de um profissional mais experiente;*
-- *O Projeto deve mostrar todas as qualificações adquiridas durante o processo de estudo;*
-- *O Projeto deve ser assertivo e trazer resultados benéficos com resultados de 40% de melhora de comunicação entre cidadãos e prefeitura.*
+## **Justificativa do Projeto**
 
-**Descrição**
+O projeto visa resolver a ineficiência na comunicação entre cidadãos e a prefeitura, fornecendo uma plataforma digital centralizada para o registro e acompanhamento transparente de problemas urbanos.
 
-*A aplicação tem como função, auxiliar a comunicação entre cidadãos e prefeitura em reportar problemas de sua cidade/região. A aplicação é construída para ser intuitiva, prática e de fácil manejo e uso para os dois âmbitos relacionais que estão usufruindo da aplicação.* 
+## **Critério de Sucesso**
 
-**Produto**
+- Desenvolvimento da capacidade de trabalhar e organizar o desenvolvimento de um software em conjunto (90%)
+- Aprovação dos professores (100%)
 
-- **O site apresentará como conteúdo:**
-1. **Registrar ocorrências**
-    - Relatar o problema claramente.
-    - Escolher a categoria (buraco, iluminação, vazamento etc.).
-    - Informar o endereço.
-    - Anexar fotos.
-    - Informar contato (opcional).
-2. **Visualizar ocorrências**
-    - Ver ocorrências da região ou da cidade inteira.
-    - Filtrar por status, categoria e data.
-    - Ver detalhes completos: descrição, localização, fotos e histórico.
-3. **Acompanhar status**
-    - Acompanhar ocorrências enviadas pelo usuário.
-    - Receber notificações de atualização.
-4. **Extras (opcionais)**
-    - Autenticação de usuários.
-    - Comentários nas ocorrências.
-    - Avaliação da resolução.
-    - Painel administrativo para gestão.
-<html>
-<body>
-<!--StartFragment--><p><strong>Equipe do Projeto</strong></p>
+## **Descrição do Projeto e Necessidades**
 
-Nome do Contribuinte | Posição | Nível de autoridade | Salário
--- | -- | -- | --
-Guilherme Viana de Souza | Desenvolvedor Full-Stack | Junior | R$22,34/H
-Nathan da Silva Costa | Desenvolvedor Full-Stack | Junior | R$22,34/H
-Victor Hugo | Desenvolvedor Full- Stack | Junior | R$22,34/H
+### **Necessidades**
 
+- O Projeto deve ser aprovado de forma técnica sob supervisão de um profissional experiente.
+- O Projeto deve mostrar todas as qualificações adquiridas durante o processo de estudo.
+- O Projeto deve ser assertivo e trazer resultados benéficos, com **40% de melhora na comunicação entre cidadãos e prefeitura**.
 
-<p><strong>Patrocinador</strong></p>
-<p><em>Yuri Komuta;
-Marcel Teiceira;
-Fernando Leonid;
-Celso Furtado;</em></p>
-<p><strong>Stakeholders</strong></p>
-<ul>
-<li><em>PO/Desenvolvedor: Guilherme Viana de Souza</em> - <strong>Influência:</strong> <em>Alta</em></li>
-<li>Desenvolvedor: Nathan da silva costa - influência: alta</li>
-<li>Desenvolvedor: Victor Hugo - influência: alta</li>
-<li><em>Patrocinador: Professores</em> - <strong>Influência:</strong> <em>Alta</em></li>
-</ul>
-<p><strong>Premissas</strong></p>
-<ul>
-<li><em>A aplicação deve trazer um âmbito profissional e personalizado sobre o profissional direcionado da aplicação;</em></li>
-<li><em>A aplicação deixará claro qualidades pontuais de profissionalismo do profissional em questão;</em></li>
-<li><em>A aplicação deverá ser atrativo para empregadores e patrocinadores;</em></li>
-<li><em>A aplicação deve ter sucesso de aprovação.</em></li>
-</ul>
-<p><strong>Restrições</strong></p>
-<ul>
-<li><em>Prazo: 15 dias uteis (60 - Horas de trabalho no SENAI)</em></li>
-</ul>
-<!-- notionvc: cb7005d0-7da8-4c9c-b540-969ea2b3bfc5 --><!--EndFragment-->
-</body>
-</html>
-<html>
-<body>
-<!--StartFragment--><p><strong>Marcos</strong></p>
+### **Descrição**
 
-Marcos | Previsões
--- | --
-Finalização da TAP | 21/11/2025
-Finalização do backlog/issues | 23/10/202
-Criação da landing page utilizando-me do conhecimento adquirido | 31/10/25
-Aprovação da professora sobre o projeto | 04/11/2025
-Verificação de pequenos erros sobre a aplicação | 05/11/2025
-Publicação do portifólio | 10/11/2025
+A aplicação tem como função auxiliar a comunicação entre cidadãos e prefeitura no reporte de problemas da cidade/região. A aplicação é construída para ser intuitiva, prática e de fácil uso para ambos os lados envolvidos.
 
-<html>
-<body>
-<!--StartFragment--><p><strong>Riscos</strong></p>
+### **Produto**
 
-Descrição | Probabilidade | Impacto | Ações de mitigação
--- | -- | -- | --
-Perda total do projeto | Baixa | Alto | Versionamento cuidadoso do projeto. Controle de visualizações da página. Controle sobre todo o sistema de segurança do projeto. Exportação do código para máquina pessoal para maior controle de riscos de perda ou corrompimento total do projeto.
-Atraso referente ao projeto | Baixa | Alto | Identificação do problema que causa o atraso. Controle sobre horários para um melhor compreendimento sobre o atraso. Utilização de tempo livre disponível para a continuação de tarefas atrasadas. Controle sobre aspectos socioemocionais que possam afetar o andamento do projeto
-Ocupação de tempo disponível para o projeto em ações pessoais | Alta | Médio | Conversar com responsáveis para o controle de ações que possam infelizmente entrar em atraso.
-Problemas relacionados a configuração da aplicação | Médio | Médio | Utilização de exemplos como referência da internet. Codificação de forma retrocedida caso aja dificuldade na utilização das ferramentas CSS e HTML
+O site apresentará como conteúdo:
 
+### **1. Registrar ocorrências**
 
-<p>Pendente</p>
-<p><strong>Reserva de contingência:</strong></p>
-<ul>
-<li>20% - Pendente</li>
-</ul>
-<!-- notionvc: 851bae10-f05b-4b20-a9a8-c8e53a6be29e --><!--EndFragment-->
-</body>
-</html>
+- Relatar o problema claramente.
+- Escolher a categoria (buraco, iluminação, vazamento etc.).
+- Informar o endereço.
+- Anexar fotos.
+- Informar contato (opcional).
 
-</body>
-</html>
+### **2. Visualizar ocorrências**
+
+- Ver ocorrências da região ou cidade inteira.
+- Filtrar por status, categoria e data.
+- Ver detalhes: descrição, localização, fotos e histórico.
+
+### **3. Acompanhar status**
+
+- Acompanhar ocorrências enviadas pelo usuário.
+- Receber notificações de atualização.
+
+### **4. Extras - opcionais (se tiver tempo disponível será feito)**
+
+- Autenticação de usuários.
+- Comentários nas ocorrências.
+- Avaliação da resolução.
+- Painel administrativo para gestão.
+
+## **Equipe do Projeto**
+
+| Nome | Posição | Nível de autoridade | Salário |
+| --- | --- | --- | --- |
+| Guilherme Viana de Souza | Desenvolvedor Full-Stack | Junior | R$22,34/H |
+| Nathan da Silva Costa | Desenvolvedor Full-Stack | Junior | R$22,34/H |
+| Victor Hugo | Desenvolvedor Full-Stack | Junior | R$22,34/H |
+
+## **Patrocinador**
+
+- Yuri Komuta
+- Marcel Teixeira
+- Fernando Leonid
+- Celso Furtado
+
+## **Stakeholders**
+
+- **PO/Desenvolvedor:** Guilherme Viana de Souza — *Influência: Alta*
+- Desenvolvedor: Nathan da Silva Costa — *Influência: Alta*
+- Desenvolvedor: Victor Hugo — *Influência: Alta*
+- **Patrocinador:** Professores — *Influência: Alta*
+
+## **Premissas**
+
+- A aplicação utilizará dados de outras API (Viacep). As API utilizadas serão de âmbito gratuito e seguras para a utilização no projeto.
+- A aplicação utilizará de stacks estudadas pelos integrantes do grupo (Node.js, MySQL, JavaScript, HTML, CSS, Express.js e Prisma ORM). A equipe tem o conhecimento necessário para a realização do projeto com base no seu conhecimento das stacks.
+- A aplicação deve ser aprovada.
+
+## **Restrições**
+
+- Prazo: **15 dias úteis** (60 horas de trabalho no SENAI)
+
+## **Marcos**
+
+| Marcos | Previsões |
+| --- | --- |
+| Finalização da v1.1 da TAP | 21/11/2025 |
+| Finalização da modelagem conceitual do banco de dados | 25/11/2025 |
+| Funcionalidade de registrar novas ocorrências | 28/11/2025 |
+| Funcionalidade de visualizar ocorrências | 03/12/2025 |
+| Funcionalidade de acompanhar os status da ocorrência | 05/12/2025 |
+| Entrega do projeto | ??/12/2025 |
+
+## **Riscos**
+
+| Descrição | Probabilidade | Impacto | Ações de mitigação |
+| --- | --- | --- | --- |
+| Perda total do projeto | Baixa | Alto | Versionamento cuidadoso, controle de segurança e exportação do código para máquina pessoal. |
+| Atraso no projeto | Baixa | Alto | Identificação do problema, controle de horários, uso do tempo livre e gerenciamento socioemocional. |
+| Ocupação do tempo do projeto com ações pessoais | Alta | Médio | Conversar com responsáveis e reorganizar compromissos. |
+| Problemas de configuração da aplicação | Médio | Médio | Uso de exemplos como referência, recodificação retrocedida, revisão dos conteúdos que utilizaremos no projeto. |
+
+### **Reserva de contingência**
+
+- **20% — Pendente**
