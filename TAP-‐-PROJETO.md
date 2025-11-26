@@ -4,8 +4,9 @@
 
 | Versão | Data | Autor | Descrição |
 | --- | --- | --- | --- |
-| 1.0 | 20/11/2025 | Guilherme Viana de Souza, Nathan da Silva Costa | Criação da documentação TAP para o projeto. Integração do levantamento de requisitos |
-| 1.1 | 21/11/2025 | Guilherme Viana de Souza, Nathan da Silva Costa | Correção de erros/simplificações da documentação TAP. Revisão e correção do levantamento de requisitos |
+| 1.0 | 20/11/2025 | Guilherme Viana de Souza, Nathan da Silva Costa | Criação da documentação TAP para o projeto. Integração do levantamento de requisitos. |
+| 1.1 | 21/11/2025 | Guilherme Viana de Souza, Nathan da Silva Costa | Correção de erros/simplificações da documentação TAP. Revisão e correção do levantamento de requisitos. |
+|1.2| 26/11/2025 | Guilherme Viana de Souza | Revisão, alteração e correção da documentação TAP. Revisão, alteração e correção dos milestones. Correção e alteração do levantamento de requisitos. |
 
 ## **Objetivo do Projeto**
 
@@ -39,9 +40,9 @@ O site apresentará como conteúdo:
 ### **1. Registrar ocorrências**
 
 - Relatar o problema claramente.
-- Escolher a categoria (buraco, iluminação, vazamento etc.).
+- Escolher a categoria da ocorrência (Exemplo: buraco, iluminação, vazamento etc.).
 - Informar o endereço.
-- Anexar fotos.
+- Anexar fotos e vídeos.
 - Informar contato (opcional).
 
 ### **2. Visualizar ocorrências**
@@ -86,7 +87,7 @@ O site apresentará como conteúdo:
 
 ## **Premissas**
 
-- A aplicação utilizará dados de outras API (Viacep). As API utilizadas serão de âmbito gratuito e seguras para a utilização no projeto.
+- A aplicação utilizará dados de outras API (Viacep, OpenStreetMap). As API utilizadas serão de âmbito gratuito e seguras para a utilização no projeto.
 - A aplicação utilizará de stacks estudadas pelos integrantes do grupo (Node.js, MySQL, JavaScript, HTML, CSS, Express.js e Prisma ORM). A equipe tem o conhecimento necessário para a realização do projeto com base no seu conhecimento das stacks.
 - A aplicação deve ser aprovada.
 
@@ -103,7 +104,8 @@ O site apresentará como conteúdo:
 | Funcionalidade de registrar novas ocorrências | 28/11/2025 |
 | Funcionalidade de visualizar ocorrências | 03/12/2025 |
 | Funcionalidade de acompanhar os status da ocorrência | 05/12/2025 |
-| Entrega do projeto | ??/12/2025 |
+| Vídeo mostrando as principais funcionalidades do sistema concluídas| 05/12/2025|
+| Entrega do projeto | 12/12/2025 |
 
 ## **Riscos**
 
@@ -113,6 +115,7 @@ O site apresentará como conteúdo:
 | Atraso no projeto | Baixa | Alto | Identificação do problema, controle de horários, uso do tempo livre e gerenciamento socioemocional. |
 | Ocupação do tempo do projeto com ações pessoais | Alta | Médio | Conversar com responsáveis e reorganizar compromissos. |
 | Problemas de configuração da aplicação | Médio | Médio | Uso de exemplos como referência, recodificação retrocedida, revisão dos conteúdos que utilizaremos no projeto. |
+| Mal otimização do gerenciamento de tarefas| Médio | Alto | Utilização do quadro Kanban do GithubProjects para o gerenciamento de tarefas atribuídas a cada desenvolvedor. Utilização de metodologia ágil para o gerenciamento de subtarefas. |
 
 ### **Reserva de contingência**
 
